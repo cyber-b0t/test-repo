@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyi
+*.pyo
+*.pyd
+*.so
+.venv/
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local data
+downloads/
